@@ -1,0 +1,20 @@
+# Gradle / Android 构建产物
+.gradle/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+*.iml
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+
+# 生成的轨迹文件
+*.gpx
+
+# 系统文件
+.DS_Store
+Thumbs.db
